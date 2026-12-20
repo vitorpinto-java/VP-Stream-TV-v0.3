@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <title>VP Stream TV</title>
+    <link rel="stylesheet" href="/app.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="brand"><span class="mark">▶</span>
+        <div><h1>VP Stream TV</h1><small>TELEVISÃO · DIRECTO</small></div>
+    </div>
+    <span id="mode" class="tag">A carregar…</span></header>
+<main>
+    <aside><h2>Canais</h2><label for="search">Pesquisar</label><input id="search" type="search" placeholder="Nome do canal"><label for="categories">Categoria</label><select id="categories">
+        <option value="">Todas</option>
+    </select><label class="check"><input type="checkbox" id="favorites"> Apenas favoritos</label>
+        <p id="count" class="muted"></p>
+        <div id="channels" aria-label="Lista de canais"></div>
+        <button id="refresh">Actualizar lista</button>
+    </aside>
+    <section class="view">
+        <div class="eyebrow">EMISSÃO</div>
+        <h2 id="title">Escolhe um canal</h2>
+        <video id="player" controls playsinline preload="none"></video>
+        <div class="controls">
+            <button id="start" disabled>Reproduzir</button>
+            <button id="stop">Parar</button>
+        </div>
+        <p id="message" role="status">A carregar lista de canais…</p>
+        <p id="compatibility" class="muted" role="status" hidden></p>
+        <p class="muted">No automóvel, utiliza vídeo apenas quando estacionado. Respeita as autorizações do
+            fornecedor.</p></section>
+</main>
+<footer>VP Stream TV · Versão experimental 0.1</footer>
+</body>
+</html>
